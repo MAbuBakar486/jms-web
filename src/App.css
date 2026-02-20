@@ -1,0 +1,213 @@
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 220px;
+  background: #111;
+  transition: width 0.3s ease;
+  z-index: 1000;
+}
+
+.sidebar.collapsed {
+  width: 70px;
+}
+
+.sidebar-title.collapsed .title-text {
+  display: none;
+}
+
+.sidebar-menu .list-group-item {
+  background: transparent !important;
+  color: white !important;
+  border: none !important;
+  transition: all 0.3s ease;
+}
+
+.sidebar-menu .list-group-item:hover {
+  color: gold !important;
+  background: rgba(255, 215, 0, 0.1);
+}
+
+.sidebar-menu .list-group-item.active {
+  background: #0d6efd !important;
+  color: white !important;
+  border-color: #0d6efd !important;
+}
+
+/* Navbar fixed top */
+.navbar {
+margin-right: 70px;
+}
+
+.sidebar.collapsed~.navbar {
+  margin-right: 70px;
+}
+
+/* Main content area */
+.content {
+  margin-left: 220px;
+  margin-top: 20px;
+  padding: 20px;
+  transition: margin-left 0.3s ease;
+}
+
+.sidebar.collapsed~.content {
+  margin-left: 70px;
+}
+
+
+
+/* Screen Too Small */
+.screen-warning {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  background: #1f1f1f;
+  color: #fff;
+  padding: 20px;
+}
+
+.warning-box h2 {
+  margin-top: 20px;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.warning-box p {
+  font-size: 1rem;
+  color: #ccc;
+}
+
+/* Monitor frame */
+.monitor {
+  width: 300px;
+  height: 200px;
+  background: #333;
+  border-radius: 8px;
+  position: relative;
+  margin: 0 auto 20px;
+  overflow: hidden;
+}
+
+.monitor-screen {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  background: #222;
+}
+
+/* Phone inside monitor */
+.phone {
+  width: 40px;
+  height: 80px;
+  background: #eee;
+  border-radius: 6px;
+  margin: 40px auto;
+}
+
+/* Red cross overlay */
+.red-cross {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 100px;
+  color: red;
+  font-weight: bold;
+  line-height: 1;
+  pointer-events: none;
+}
+
+/* Monitor stand */
+.monitor-stand {
+  width: 80px;
+  height: 20px;
+  background: #444;
+  margin: 10px auto 0;
+  border-radius: 4px;
+}
+
+
+
+/* Profile CSS */
+.avatar {
+  width: 45px;
+  height: 45px;
+  background-color: #0d6efd;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.avatar-lg {
+  width: 70px;
+  height: 70px;
+  font-size: 24px;
+  border-radius: 50%;
+  background-color: #0d6efd;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.modal-backdrop-custom {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content-custom {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  width: 768px;
+  max-width: 95%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Compare Profiles CSS */
+.compare-card {
+  background-color: #fff;
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  min-height: 100%;
+}
+
+.avatar-lg {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: #e0e0e0;
+}
+
+
+
+/* MarriageProfile CSS */
+
+.profile-form {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
