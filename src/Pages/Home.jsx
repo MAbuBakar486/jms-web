@@ -130,7 +130,7 @@ const Home = ({ onLogin }) => {
             </button>
           </form>
 
-          <p className="terms">
+          {/* <p className="terms">
             <a
               href="https://madanimarriage.com/terms"
               target="_blank"
@@ -146,7 +146,7 @@ const Home = ({ onLogin }) => {
             >
               Privacy policy
             </a>
-          </p>
+          </p> */}
         </div>
       </div>
     </div>

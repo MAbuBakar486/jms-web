@@ -65,7 +65,7 @@ const Navbar = ({ collapsed, setCollapsed, setActivePage }) => {
   const handleLogout = () => {
     console.log("Logged out");
     // Add actual logout logic here if needed
-    // signOut(auth).then(() => window.location.reload());
+    signOut(auth).then(() => window.location.reload());
   };
 
   return (
